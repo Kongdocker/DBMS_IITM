@@ -1,0 +1,338 @@
+% This file was created by matplotlib2tikz v0.6.14.
+\begin{tikzpicture}
+
+\definecolor{color1}{rgb}{0.298039215686275,0.447058823529412,0.690196078431373}
+\definecolor{color0}{rgb}{0.917647058823529,0.917647058823529,0.949019607843137}
+\definecolor{color4}{rgb}{0.768627450980392,0.305882352941176,0.32156862745098}
+\definecolor{color2}{rgb}{0.333333333333333,0.658823529411765,0.407843137254902}
+\definecolor{color5}{rgb}{0.8,0.725490196078431,0.454901960784314}
+\definecolor{color3}{rgb}{0.505882352941176,0.447058823529412,0.698039215686274}
+
+\begin{axis}[
+xlabel={true},
+ylabel={success},
+xmin=-1, xmax=10,
+ymin=0, ymax=1.1,
+ymajorgrids,
+xmajorgrids,
+xtick={0,1,2,3,4,5,6,7,8,9},
+xticklabels={1,2,3,4,5,6,7,8,9,10},
+ytick={0,0.2,0.4,0.6,0.8,1},
+yticklabels={0.0,0.2,0.4,0.6,0.8,1.0},
+tick align=outside,
+tick pos=left,
+grid style={line width=.1pt, draw=gray!20},
+major grid style={line width=.2pt,draw=gray!20},
+axis line style={black},
+legend entries={{EXP (blind)},{EXP (informed)},{Kawashima~\cite{kawashima15}},{Ground Truth}},
+legend cell align={left},
+legend style={at={(0.97,0.46)}, anchor=south east, draw=none, fill=color0!20}
+]
+\addplot [only marks, mark size=2.0, mark=triangle*, draw=color3, fill=color3, colormap/blackwhite]
+table{%
+x                      y
++0.000000000000000e+00 +9.900000000000000e-01
++1.000000000000000e+00 +9.700000000000000e-01
++2.000000000000000e+00 +6.300000000000000e-01
++3.000000000000000e+00 +3.000000000000000e-01
++4.000000000000000e+00 +1.900000000000000e-01
++5.000000000000000e+00 +6.000000000000000e-02
++6.000000000000000e+00 +4.000000000000000e-02
++7.000000000000000e+00 +4.000000000000000e-02
++8.000000000000000e+00 +1.000000000000000e-02
++9.000000000000000e+00 +2.000000000000000e-02
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+0 0.99
+1 0.97
+2 0.63
+3 0.3
+4 0.19
+5 0.06
+6 0.04
+7 0.04
+8 0.01
+9 0.02
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+0 0.97
+0 1
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+1 0.93
+1 1
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+2 0.53
+2 0.72
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+3 0.21
+3 0.39025
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+4 0.12
+4 0.27
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+5 0.02
+5 0.11
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+6 0.01
+6 0.09
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+7 0.01
+7 0.08
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+8 0
+8 0.03
+};
+\addplot [line width=1.66pt, color3, forget plot]
+table {%
+9 0
+9 0.05
+};
+\addplot [only marks, mark size=2.0, mark=diamond*, draw=color4, fill=color4, colormap/blackwhite]
+table{%
+x                      y
++0.000000000000000e+00 +1.000000000000000e+00
++1.000000000000000e+00 +9.200000000000000e-01
++2.000000000000000e+00 +7.300000000000000e-01
++3.000000000000000e+00 +4.000000000000000e-01
++4.000000000000000e+00 +2.800000000000000e-01
++5.000000000000000e+00 +2.000000000000000e-01
++6.000000000000000e+00 +2.100000000000000e-01
++7.000000000000000e+00 +1.300000000000000e-01
++8.000000000000000e+00 +5.000000000000000e-02
++9.000000000000000e+00 +9.000000000000000e-02
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+0 1
+1 0.92
+2 0.73
+3 0.4
+4 0.28
+5 0.2
+6 0.21
+7 0.13
+8 0.05
+9 0.09
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+0 1
+0 1
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+1 0.86
+1 0.97
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+2 0.64
+2 0.81
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+3 0.3
+3 0.5
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+4 0.19
+4 0.37
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+5 0.12
+5 0.28
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+6 0.14
+6 0.29
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+7 0.07
+7 0.2
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+8 0.01
+8 0.1
+};
+\addplot [line width=1.66pt, color4, forget plot]
+table {%
+9 0.04
+9 0.15
+};
+
+\addplot [only marks, mark size=2.0, mark=square*, draw=color2, fill=color2, colormap/blackwhite]
+table{%
+x                      y
++0.000000000000000e+00 +9.822222212577160e-01
++1.000000000000000e+00 +9.837037209040648e-01
++2.000000000000000e+00 +9.422222190875770e-01
++3.000000000000000e+00 +6.977777613811720e-01
++4.000000000000000e+00 +2.785184612911492e-01
++5.000000000000000e+00 +8.296289512602513e-02
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+0 0.982222221257716
+1 0.983703720904065
+2 0.942222219087577
+3 0.697777761381172
+4 0.278518461291149
+5 0.0829628951260251
+6 nan
+7 nan
+8 nan
+9 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+0 nan
+0 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+1 nan
+1 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+2 nan
+2 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+3 nan
+3 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+4 nan
+4 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+5 nan
+5 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+6 nan
+6 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+7 nan
+7 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+8 nan
+8 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+9 nan
+9 nan
+};
+\addplot [only marks, mark size=2.0, draw=color5, mark=x, fill=color5, colormap/blackwhite]
+table{%
+x                      y
++0.000000000000000e+00 +1.000000000000000e+00
++1.000000000000000e+00 +1.000000000000000e+00
++2.000000000000000e+00 +1.000000000000000e+00
++3.000000000000000e+00 +1.000000000000000e+00
++4.000000000000000e+00 +1.000000000000000e+00
++5.000000000000000e+00 +1.000000000000000e+00
++6.000000000000000e+00 +1.000000000000000e+00
++7.000000000000000e+00 +1.000000000000000e+00
++8.000000000000000e+00 +1.000000000000000e+00
++9.000000000000000e+00 +1.000000000000000e+00
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+0 1
+1 1
+2 1
+3 1
+4 1
+5 1
+6 1
+7 1
+8 1
+9 1
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+0 nan
+0 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+1 nan
+1 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+2 nan
+2 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+3 nan
+3 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+4 nan
+4 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+5 nan
+5 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+6 nan
+6 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+7 nan
+7 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+8 nan
+8 nan
+};
+\addplot [line width=1.66pt, color5, dotted, forget plot]
+table {%
+9 nan
+9 nan
+};
+\end{axis}
+
+\end{tikzpicture}

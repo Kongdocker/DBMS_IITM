@@ -25,81 +25,8 @@ major grid style={line width=.2pt,draw=gray!20},
 axis line style={black},
 legend style={at={(0.03,0.97)}, anchor=north west, draw=none, fill=color0!20},
 legend cell align={left},
-legend entries={{Kawashima~\cite{kawashima15}}, {EXP (blind)}, {EXP (informed)},{Ground Truth}}
+legend entries={{EXP (blind)}, {EXP (informed)}, {Kawashima~\cite{kawashima15}}, {Ground Truth}}
 ]
-\addplot [only marks, mark size=2.0, mark=square*, draw=color2, fill=color2, colormap/blackwhite]
-table{%
-x                      y
-+0.000000000000000e+00 +1.000000000000000e+00
-+1.000000000000000e+00 +2.000000000000000e+00
-+2.000000000000000e+00 +2.987442378071903e+00
-+3.000000000000000e+00 +3.821715111593599e+00
-+4.000000000000000e+00 +4.163430371330779e+00
-+5.000000000000000e+00 +4.438511376242037e+00
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-0 1
-1 2
-2 2.9874423780719
-3 3.8217151115936
-4 4.16343037133078
-5 4.43851137624204
-6 nan
-7 nan
-8 nan
-9 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-0 nan
-0 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-1 nan
-1 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-2 nan
-2 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-3 nan
-3 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-4 nan
-4 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-5 nan
-5 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-6 nan
-6 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-7 nan
-7 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-8 nan
-8 nan
-};
-\addplot [line width=1.66pt, color2, forget plot]
-table {%
-9 nan
-9 nan
-};
 
 \addplot [only marks, mark size=2.0, mark=triangle*, draw=color3, fill=color3, colormap/blackwhite]
 table{%
@@ -255,6 +182,81 @@ table {%
 9 7.14
 9 7.76025
 };
+
+\addplot [only marks, mark size=2.0, mark=square*, draw=color2, fill=color2, colormap/blackwhite]
+table{%
+x                      y
++0.000000000000000e+00 +1.000000000000000e+00
++1.000000000000000e+00 +2.000000000000000e+00
++2.000000000000000e+00 +2.987442378071903e+00
++3.000000000000000e+00 +3.821715111593599e+00
++4.000000000000000e+00 +4.163430371330779e+00
++5.000000000000000e+00 +4.438511376242037e+00
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+0 1
+1 2
+2 2.9874423780719
+3 3.8217151115936
+4 4.16343037133078
+5 4.43851137624204
+6 nan
+7 nan
+8 nan
+9 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+0 nan
+0 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+1 nan
+1 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+2 nan
+2 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+3 nan
+3 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+4 nan
+4 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+5 nan
+5 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+6 nan
+6 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+7 nan
+7 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+8 nan
+8 nan
+};
+\addplot [line width=1.66pt, color2, forget plot]
+table {%
+9 nan
+9 nan
+};
+
 \addplot [only marks, mark size=2.0, draw=color5, mark=x, fill=color5, colormap/blackwhite]
 table{%
 x                      y
